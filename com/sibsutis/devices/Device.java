@@ -13,10 +13,10 @@ public abstract class Device implements Printable {
         this.ip = ip;
     }
     
-    // Абстрактный метод для получения типа устройства
+    
     public abstract String getDeviceType();
     
-    // Реализация метода из интерфейса Printable
+    
     @Override
     public String sprint() {
         String ipInfo = (ip != null) ? ip : "не задан";
@@ -26,22 +26,22 @@ public abstract class Device implements Printable {
                " руб., IP: " + ipInfo;
     }
     
-    // Геттеры
+    
     public int getDevice() { return device; }
     public int getPrice() { return price; }
     public String getIp() { return ip; }
     
-    // Сеттеры
+    
     public void setDevice(int device) { this.device = device; }
     public void setPrice(int price) { this.price = price; }
     public void setIp(String ip) { this.ip = ip; }
     
-    // Метод split (не совсем понял назначение, но добавил как в диаграмме)
+    
     public int split() {
-        return 0; // Заглушка, нужно уточнить логику
+        return 0; 
     }
     
-    // equals и hashCode для базового класса
+    
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;

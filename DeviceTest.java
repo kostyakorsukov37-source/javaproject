@@ -4,25 +4,25 @@ import com.sibsutis.devices.Device;
 
 public class DeviceTest {
     public static void main(String[] args) {
-        // Создаем устройства
+        
         Device pc1 = new PersonalComputer(1, 50000, "192.168.1.100");
         Device pc2 = new PersonalComputer(2, 45000);
         Device phone1 = new Phone(3, 30000, "192.168.1.101");
         Device phone2 = new Phone(4, 25000);
         
-        // Тестируем метод sprint()
+        
         System.out.println("=== Информация об устройствах ===");
         System.out.println(pc1.sprint());
         System.out.println(pc2.sprint());
         System.out.println(phone1.sprint());
         System.out.println(phone2.sprint());
         
-        // Тестируем getDeviceType()
+        
         System.out.println("\n=== Типы устройств ===");
         System.out.println("PC1 тип: " + pc1.getDeviceType());
         System.out.println("Phone1 тип: " + phone1.getDeviceType());
         
-        // Тестируем equals и hashCode
+        
         System.out.println("\n=== Тестирование equals ===");
         Device pc3 = new PersonalComputer(1, 50000, "192.168.1.100");
         System.out.println("pc1.equals(pc3): " + pc1.equals(pc3));
