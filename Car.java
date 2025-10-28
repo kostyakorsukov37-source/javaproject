@@ -4,10 +4,10 @@ public class Car {
     private String model;
     private int year;
     private String color;
-    private int cost;
-    private int regnumber;
+    private double cost;
+    private String regnumber;
 
-    public Car(int id, String brand, String model, int year, String color, double cost, double regnumber) {
+    public Car(int id, String brand, String model, int year, String color, double cost, String regnumber) {
         this.id = id;
         this.brand = brand;
         this.model = model;
@@ -69,7 +69,7 @@ public class Car {
         return regnumber;
     }
 
-    public void setRegnumber(double regnumber) {
+    public void setRegnumber(String regnumber) {
         this.regnumber = regnumber;
     }
 }
